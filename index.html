@@ -3481,6 +3481,114 @@ section{scroll-margin-top:118px}
 @media (prefers-reduced-motion:reduce){
   .reveal{transform:none}
 }
+
+/* ===== compact spacing: no dead air between sections =====
+   Same theme, colours and content; the gaps are simply tightened
+   so every page reads full and the scroll stays short. */
+.sec{padding:48px 0 6px}
+#homeCats{padding-top:40px}
+.page-hero+.sec{padding-top:32px}
+.sec h2{margin-top:10px}
+.sec .lead{margin-top:10px}
+.sec-head{gap:8px}
+.hero-copy{padding:40px 24px 4px;gap:12px}
+.hero-ctas{margin-top:6px}
+.hero-stage{padding:18px 10px 58px}
+.ticker{padding:10px 0}
+.page-hero{padding:44px 24px 4px}
+.page-hero h1{margin-top:12px}
+.page-hero p{margin-top:12px}
+.home-intro{padding:28px 0 4px}
+.home-cats{margin-top:18px}
+.hc-body{padding:14px 8px 4px}
+.mini-rail{margin-top:24px}
+.home-cta{margin-top:44px;padding:40px 24px;gap:16px}
+.home-facts{margin-top:14px}
+.home-facts>div{padding:14px 12px}
+.about-grid{margin-top:20px}
+.about-points{margin-top:16px;gap:10px}
+.about-visual{min-height:360px}
+.counters{margin-top:20px}
+.counter{padding:18px 14px}
+.logo-story{margin-top:32px}
+.logo-story .ls-visual{padding:28px 20px}
+.values-wrap{margin-top:20px;padding-top:24px}
+.values-grid,.fac-grid,.why-grid,.photo-strip{margin-top:18px}
+.value-card,.fac-card,.services-grid li{padding:18px 4px}
+.why-card{padding:18px 4px}
+.services{margin-top:32px}
+.services-grid{margin-top:16px}
+.rail-box,.runway-box,.hscroll,.cine,.turn-stage{margin-top:18px}
+.filter-row{margin-top:16px}
+.products{margin-top:14px}
+.p-body{padding:14px 8px 6px}
+.fitting-box{margin-top:18px}
+.fit-choose{margin-top:16px}
+.fit-quote-row{padding-top:18px}
+.fit-tray{padding-top:16px}
+.swap-grid,.q-grid,.process{margin-top:20px}
+.journey-track{height:235vh;margin-top:16px}
+.hscroll{height:180vh}
+.step{min-height:36vh;padding:24px 4px}
+.process-panel{min-height:400px;padding:24px}
+.faq{margin-top:16px}
+.faq-q{padding:14px 2px}
+.faq-a p{padding-bottom:14px}
+.q-list li{padding:13px 2px}
+.q-note{padding:20px}
+.quote{margin-top:40px;padding:40px 0 0}
+.contact-list{margin-top:18px;gap:8px}
+.contact-list div{padding:12px 2px}
+.f-grid{margin-top:14px;gap:12px}
+
+/* footer: columns side by side instead of one tall centred stack */
+footer{margin-top:48px;text-align:left}
+.foot-grid{grid-template-columns:1.35fr .75fr .95fr 1.1fr;gap:32px;
+  padding:38px 0 26px;justify-items:stretch}
+.foot-brand{align-items:flex-start}
+.foot-about{margin-top:10px;max-width:34ch}
+footer h4{margin-bottom:12px}
+.foot-links{justify-items:start;gap:0}
+.foot-links a{min-height:34px;padding:4px 0}
+.foot-contact{justify-items:start;gap:10px}
+.foot-cta{margin-top:16px}
+.foot-wordmark{margin-top:0;padding-top:12px}
+.foot-wordmark .fw-letters{font-size:clamp(36px,6vw,64px)}
+.foot-wordmark .fw-stitch{margin:8px auto 2px}
+.foot-bottom{padding:14px 0 calc(16px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+  gap:6px 24px}
+@media (max-width:1020px){
+  .foot-grid{grid-template-columns:1fr 1fr;gap:26px 32px}
+}
+@media (max-width:760px){
+  .sec{padding:34px 0 4px}
+  #homeCats{padding-top:28px}
+  .page-hero+.sec{padding-top:24px}
+  .hero-copy{padding:28px 16px 2px}
+  .hero-stage{padding:14px 6px 56px}
+  .page-hero{padding:32px 16px 2px}
+  .home-intro{padding-top:24px}
+  .home-cta{margin-top:36px;padding:32px 18px}
+  .about-visual{min-height:300px}
+  .logo-story{margin-top:24px}
+  .services{margin-top:24px}
+  .journey-track{height:200vh}
+  .hscroll{height:155vh}
+  .step{min-height:30vh;padding:20px 2px}
+  .process-panel{min-height:280px;padding:20px}
+  .quote{margin-top:32px;padding:32px 0 0}
+  .products{gap:20px 12px}
+  footer{margin-top:36px;padding-bottom:88px}
+  .foot-grid{grid-template-columns:1fr 1fr;gap:22px 20px;padding:30px 0 20px}
+  .foot-brand{grid-column:1/-1;padding-bottom:0}
+  .foot-grid>.foot-col:last-child{grid-column:1/-1}
+  .foot-col{border-top:none;padding:0}
+  footer h4{margin-bottom:8px}
+  .foot-links a{min-height:44px;font-size:11px;border-bottom:none}
+  .foot-cta{width:auto;margin-bottom:0}
+  .foot-wordmark{padding-top:14px}
+  .foot-bottom{flex-direction:column;align-items:center;gap:4px}
+}
 </style>
 <script>
 (function(){
